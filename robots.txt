@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cahyata.github.io/audio-lab/sitemap.xml
